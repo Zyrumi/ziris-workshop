@@ -21,17 +21,17 @@
       "id": "FriendsCraft",
       "name": "FriendsCraft",
       "description": "Share professions, gold, recipes, bags and a shopping list with your friends.",
-      "version": "0.5.7",
-      "url": "addons/FriendsCraft-0.5.7.zip",
-      "sha256": "9326ed6358c0e983805955c5775afd9a7a5f098b13366b5721e6cf2a25337a56"
+      "version": "0.6.0",
+      "url": "addons/FriendsCraft-0.6.0.zip",
+      "sha256": "97d39600e96cab79391bce15a7f036f1e2cd0bb946075be84b78e63f347d1dd8"
     },
     {
       "id": "ZyrumisLibram",
       "name": "Zyrumi's Libram",
       "description": "Paladin helper: blessing, aura and Righteous Fury reminders with one-key buffing, a Tank / DPS switch, threat for tanks, cleanse buttons, a healer mana warning and a class quest checklist.",
-      "version": "1.0.2",
-      "url": "addons/ZyrumisLibram-1.0.2.zip",
-      "sha256": "c6cbc1e52836ee5d9da7beda90924bd93291bd81a2b23bebeaded7dee7882df4"
+      "version": "1.2.0",
+      "url": "addons/ZyrumisLibram-1.2.0.zip",
+      "sha256": "a7e893a875bb8a48d24af464d1a0b0d4bd005f7dae57a38888fc36d0bb9f0e5d"
     }
   ]
 }
