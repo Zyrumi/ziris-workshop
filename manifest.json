@@ -21,9 +21,9 @@
       "id": "FriendsCraft",
       "name": "FriendsCraft",
       "description": "Share professions, gold, recipes, bags and a shopping list with your friends.",
-      "version": "0.6.0",
-      "url": "addons/FriendsCraft-0.6.0.zip",
-      "sha256": "97d39600e96cab79391bce15a7f036f1e2cd0bb946075be84b78e63f347d1dd8"
+      "version": "0.6.1",
+      "url": "addons/FriendsCraft-0.6.1.zip",
+      "sha256": "e69d631b77ad0e9257f0f216ddf25a3e87553bca57540fd1f7c4a7e380c35541"
     },
     {
       "id": "ZyrumisLibram",
