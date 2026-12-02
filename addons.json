@@ -1,5 +1,6 @@
 [
   {"id": "ZirisToolkit", "source": "G:/Claude/ZirisToolkit", "replaces": ["LootHighlight", "FreshRanks"]},
   {"id": "FriendsCraft", "source": "G:/Claude/FriendsCraft"},
-  {"id": "ZyrumisLibram", "source": "G:/Claude/ZyrumisLibram"}
+  {"id": "ZyrumisLibram", "source": "G:/Claude/ZyrumisLibram"},
+  {"id": "QuestScout", "source": "G:/Claude/QuestScout"}
 ]
