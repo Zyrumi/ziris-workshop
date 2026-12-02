@@ -36,7 +36,7 @@
     {
       "id": "QuestScout",
       "name": "Quest Scout",
-      "description": "Shows quest level, chain step, dungeon lead and final reward in the quest giver windows.",
+      "description": "Shows quest level, chain step, breadcrumb quests, dungeon lead and final reward in the quest giver windows and your quest log.",
       "version": "0.1.0",
       "url": "addons/QuestScout-0.1.0.zip",
       "sha256": "c165b7ca0288d9a84b903638ff40becf978755e06e29aceb2d259ebe674d6a3f"

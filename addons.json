@@ -2,5 +2,5 @@
   {"id": "ZirisToolkit", "source": "G:/Claude/ZirisToolkit", "replaces": ["LootHighlight", "FreshRanks"]},
   {"id": "FriendsCraft", "source": "G:/Claude/FriendsCraft"},
   {"id": "ZyrumisLibram", "source": "G:/Claude/ZyrumisLibram"},
-  {"id": "QuestScout", "source": "G:/Claude/QuestScout"}
+  {"id": "QuestScout", "source": "G:/Claude/QuestScout", "description": "Shows quest level, chain step, breadcrumb quests, dungeon lead and final reward in the quest giver windows and your quest log."}
 ]
