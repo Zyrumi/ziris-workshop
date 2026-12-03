@@ -36,10 +36,10 @@
     {
       "id": "QuestScout",
       "name": "Quest Scout",
-      "description": "Shows quest level, chain step, breadcrumb quests, dungeon lead and final reward in the quest giver windows and your quest log.",
-      "version": "0.1.0",
-      "url": "addons/QuestScout-0.1.0.zip",
-      "sha256": "c165b7ca0288d9a84b903638ff40becf978755e06e29aceb2d259ebe674d6a3f"
+      "description": "Shows quest level, chain step, breadcrumb and repeatable quests, dungeon lead, final reward and quest bags in the quest giver windows and your quest log.",
+      "version": "0.2.0",
+      "url": "addons/QuestScout-0.2.0.zip",
+      "sha256": "c56c1d0fb5d1eb8d5171cfd2fd174da3d684e95c917860bea5684c8151e5df79"
     }
   ]
 }
