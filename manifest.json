@@ -29,9 +29,9 @@
       "id": "ZyrumisLibram",
       "name": "Zyrumi's Libram",
       "description": "Paladin helper: blessing, aura and Righteous Fury reminders with one-key buffing, a Tank / DPS switch, threat for tanks, cleanse buttons, a healer mana warning and a class quest checklist.",
-      "version": "1.2.1",
-      "url": "addons/ZyrumisLibram-1.2.1.zip",
-      "sha256": "a3a7b337a98dd41225318c82a19c4333b56f094aa98f049e61dc83a546823c20"
+      "version": "1.2.2",
+      "url": "addons/ZyrumisLibram-1.2.2.zip",
+      "sha256": "30ec586c138b09778c6ec1f969c1f69cbad8c1c55f52c46a9983ceb225c18fcf"
     },
     {
       "id": "QuestScout",
